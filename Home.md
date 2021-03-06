@@ -94,5 +94,5 @@ This page will be updated with the number of Pokémon in each section of this re
 * **Pokémon GO**: Transferred Pokémon dumped from SWSH or HOME.
     * HOMEbound: 102
     * SWSH Compatible: 210
-* **Raid**: 20312
+* **Raid**: 21067
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
