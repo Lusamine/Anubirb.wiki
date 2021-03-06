@@ -97,7 +97,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * **Distribution**: Distribution events through Wild Area News. 4290
     * **Shared**: Raid events hosted to other players. 269
     * **Orion - Base**: Base game Wild Area. 12735
-    * **Orion - Distribution Crystal**: Distribution Crystals at Watchtower Ruins. 2
+    * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
     * **Rigel1 - Isle of Armor**: 2729
     * **Rigel2 - Crown Tundra**: 1043
     * **Rigel2 - Dynamax Adventure**: 19
