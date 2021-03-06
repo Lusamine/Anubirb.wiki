@@ -1,5 +1,6 @@
 This page will be updated with the number of Pokémon in each section of this repository.
 
+* **Dynamax Adventure**: 19
 * **Egg**: 30885
 * **Encounter Slots**:
     * Fishing - Route 2: 39343
