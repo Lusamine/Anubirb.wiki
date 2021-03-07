@@ -21,9 +21,6 @@ This page will be updated with the number of Pokémon in each section of this re
         * Dracovish: 395
         * Arctovish: 1747
         * Kubfu: 2409
-        * Glastrier: 3499
-        * Spectrier: 15
-        * Calyrex: 2261
     * In-Game Trade: Traded to you by an NPC. Has their OT.
         * Regina's Meowth: 998
         * Regina's Ponyta: 8930
@@ -79,7 +76,9 @@ This page will be updated with the number of Pokémon in each section of this re
         * Eternatus: 1536
         * Regieleki: 4709
         * Regidrago: 149
-        * Calyrex: 3807
+        * Glastrier: 3499
+        * Spectrier: 15
+        * Calyrex: 6068
         * Motostoke Stadium: 5
 * **Mystery Gift**: Collected from official servers by a hard-working bot.
     * KIBO Pikachu: 756
