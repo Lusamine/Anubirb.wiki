@@ -16,6 +16,7 @@ This page will be updated with the number of Pokémon in each section of this re
         * Gmax Charmander: 339
         * Gmax Squirtle: 8
         * Porygon: 361
+        * Cosmog: 5815
         * Dracozolt: 8612
         * Arctozolt: 1376
         * Dracovish: 395
@@ -69,7 +70,6 @@ This page will be updated with the number of Pokémon in each section of this re
         * Regice: 13327
         * Registeel: 2764
         * Regigigas: 3777
-        * Cosmog: 5815
         * Impidimp (Glimwood Tangle): 15597
         * Morgrem (Glimwood Tangle): 34
         * Zacian: 15412
