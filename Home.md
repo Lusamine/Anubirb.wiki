@@ -5,7 +5,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * Fishing - Route 2: 39343
     * Overworld - Glimwood Tangle (SH ENG): 5524
     * Overworld - Glimwood Tangle (SH KOR): 46522
-    * Overworld - Glimwood Tangle (SW): 205244
+    * Overworld - Glimwood Tangle (SW): 227759
     * Overworld - Old Cemetery: 1010
     * Overworld - Route 1 (Captured Wooloo): 63324
     * Overworld - Slumbering Weald: 6067
@@ -21,6 +21,9 @@ This page will be updated with the number of Pokémon in each section of this re
         * Dracovish: 395
         * Arctovish: 1747
         * Kubfu: 2409
+        * Glastrier: 3499
+        * Spectrier: 15
+        * Calyrex: 2261
     * In-Game Trade: Traded to you by an NPC. Has their OT.
         * Regina's Meowth: 998
         * Regina's Ponyta: 8930
@@ -94,11 +97,11 @@ This page will be updated with the number of Pokémon in each section of this re
     * HOMEbound: 110
     * SWSH Compatible: 243
 * **Raid**:
-    * **Distribution**: Distribution events through Wild Area News. 4290
+    * **Distribution**: Distribution events through Wild Area News. 4326
     * **Shared**: Raid events hosted to other players. 269
-    * **Orion - Base**: Base game Wild Area. 12735
+    * **Orion - Base**: Base game Wild Area. 12766
     * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
-    * **Rigel1 - Isle of Armor**: 2729
-    * **Rigel2 - Crown Tundra**: 1043
+    * **Rigel1 - Isle of Armor**: 2753
+    * **Rigel2 - Crown Tundra**: 1077
     * **Rigel2 - Dynamax Adventure**: 19
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
