@@ -94,8 +94,8 @@ This page will be updated with the number of Pokémon in each section of this re
 	* World Cap Pikachu: 647
     * VGC20 Porygon2: 1328
 * **Pokémon GO**: Transferred Pokémon dumped from SWSH or HOME.
-    * HOMEbound: 110
-    * SWSH Compatible: 243
+    * HOMEbound: 163
+    * SWSH Compatible: 329
 * **Raid**:
     * **Distribution**: Distribution events through Wild Area News. 4326
     * **Shared**: Raid events hosted to other players. 269
