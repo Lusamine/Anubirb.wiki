@@ -2,7 +2,7 @@ This page will be updated with the number of Pokémon in each section of this re
 
 * **Egg**: 30885
 * **Encounter Slots**:
-    * Fishing - Route 2: 39343
+    * Fishing - Route 2 (Dex Recommendation Feebas): 39343
     * Overworld - Glimwood Tangle (SH ENG): 12249
     * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247680
