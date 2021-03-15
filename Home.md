@@ -3,10 +3,10 @@ This page will be updated with the number of Pokémon in each section of this re
 * **Egg**: 30885
 * **Encounter Slots**:
     * Fishing - Route 2: 39343
-    * Overworld - Glimwood Tangle (SH ENG): 5524
+    * Overworld - Glimwood Tangle (SH ENG): 12249
     * Overworld - Glimwood Tangle (SH KOR): 46522
-    * Overworld - Glimwood Tangle (SW): 227759
-    * Overworld - Old Cemetery: 1010
+    * Overworld - Glimwood Tangle (SW): 247680
+    * Overworld - Old Cemetery: 2101
     * Overworld - Route 1 (Captured Wooloo): 63324
     * Overworld - Slumbering Weald: 6067
     * Tree - Stepping-Stone Sea: 7509
@@ -103,5 +103,5 @@ This page will be updated with the number of Pokémon in each section of this re
     * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
     * **Rigel1 - Isle of Armor**: 2753
     * **Rigel2 - Crown Tundra**: 1077
-    * **Rigel2 - Dynamax Adventure**: 19
+    * **Rigel2 - Dynamax Adventure**: 30
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
