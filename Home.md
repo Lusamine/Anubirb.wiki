@@ -17,6 +17,7 @@ This page will be updated with the number of Pokémon in each section of this re
         * Gmax Squirtle: 8
         * Porygon: 361
         * Cosmog: 5815
+        * Toxel: 246
         * Dracozolt: 8612
         * Arctozolt: 1376
         * Dracovish: 395
