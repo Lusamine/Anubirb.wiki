@@ -66,10 +66,13 @@ This page will be updated with the number of Pokémon in each section of this re
         * Obstagoon (Route 2): 26
         * Falinks (Route 8): 23
     * Scripted: Pokémon that require you to interact to start an encounter.
+        * Vulpix (Motostoke Stadium): 1085
         * Regirock: 10490
         * Regice: 13327
         * Registeel: 2764
         * Regigigas: 3777
+        * Litwick (Motostoke Stadium): 1870
+        * Sizzlipede (Motostoke Stadium): 741
         * Impidimp (Glimwood Tangle): 15597
         * Morgrem (Glimwood Tangle): 34
         * Zacian: 15412
@@ -80,7 +83,6 @@ This page will be updated with the number of Pokémon in each section of this re
         * Glastrier: 3499
         * Spectrier: 15
         * Calyrex: 6068
-        * Motostoke Stadium: 5
 * **Mystery Gift**: Collected from official servers by a hard-working bot.
     * KIBO Pikachu: 756
     * P25 Sing Pikachu: 2016
