@@ -106,5 +106,5 @@ This page will be updated with the number of Pokémon in each section of this re
     * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
     * **Rigel1 - Isle of Armor**: 2753
     * **Rigel2 - Crown Tundra**: 1077
-    * **Rigel2 - Dynamax Adventure**: 30
+    * **Rigel2 - Dynamax Adventure**: 39
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
