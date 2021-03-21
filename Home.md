@@ -79,7 +79,7 @@ This page will be updated with the number of Pokémon in each section of this re
         * Zacian: 15412
         * Zacian (Shiny Enabled): 20174
         * Eternatus: 1536
-        * Regieleki: 4709
+        * Regieleki: 5208
         * Regidrago: 149
         * Glastrier: 3499
         * Spectrier: 15
