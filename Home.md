@@ -71,7 +71,7 @@ This page will be updated with the number of Pokémon in each section of this re
         * Regirock: 10490
         * Regice: 13327
         * Registeel: 2764
-        * Regigigas: 3777
+        * Regigigas: 5067
         * Litwick (Motostoke Stadium): 1870
         * Sizzlipede (Motostoke Stadium): 741
         * Impidimp (Glimwood Tangle): 15597
@@ -100,11 +100,11 @@ This page will be updated with the number of Pokémon in each section of this re
     * HOMEbound: 163
     * SWSH Compatible: 329
 * **Raid**:
-    * **Distribution**: Distribution events through Wild Area News. 4326
+    * **Distribution**: Distribution events through Wild Area News. 4336
     * **Shared**: Raid events hosted to other players. 269
-    * **Orion - Base**: Base game Wild Area. 12766
+    * **Orion - Base**: Base game Wild Area. 12777
     * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
-    * **Rigel1 - Isle of Armor**: 2753
-    * **Rigel2 - Crown Tundra**: 1077
+    * **Rigel1 - Isle of Armor**: 2795
+    * **Rigel2 - Crown Tundra**: 1095
     * **Rigel2 - Dynamax Adventure**: 39
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
