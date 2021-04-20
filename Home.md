@@ -5,8 +5,9 @@ This page will be updated with the number of Pokémon in each section of this re
     * Fishing - Route 2 (Dex Recommendation Feebas): 39343
     * Overworld - Glimwood Tangle (SH ENG): 12249
     * Overworld - Glimwood Tangle (SH KOR): 46522
-    * Overworld - Glimwood Tangle (SW): 247680
-    * Overworld - Old Cemetery: 2101
+    * Overworld - Glimwood Tangle (SW): 247669
+    * Overworld - Old Cemetery (SH): 25523
+    * Overworld - Old Cemetery (SW): 1010 files
     * Overworld - Route 1 (Captured Wooloo): 63324
     * Overworld - Slumbering Weald: 6067
     * Tree - Stepping-Stone Sea: 7509
@@ -100,11 +101,11 @@ This page will be updated with the number of Pokémon in each section of this re
     * HOMEbound: 163
     * SWSH Compatible: 329
 * **Raid**:
-    * **Distribution**: Distribution events through Wild Area News. 4336
+    * **Distribution**: Distribution events through Wild Area News. 4360
     * **Shared**: Raid events hosted to other players. 269
-    * **Orion - Base**: Base game Wild Area. 12777
+    * **Orion - Base**: Base game Wild Area. 12799
     * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
-    * **Rigel1 - Isle of Armor**: 2795
-    * **Rigel2 - Crown Tundra**: 1095
+    * **Rigel1 - Isle of Armor**: 2811
+    * **Rigel2 - Crown Tundra**: 1109
     * **Rigel2 - Dynamax Adventure**: 39
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
