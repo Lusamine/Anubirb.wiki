@@ -7,7 +7,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247669
     * Overworld - Old Cemetery (SH): 25523
-    * Overworld - Old Cemetery (SW): 1010 files
+    * Overworld - Old Cemetery (SW): 1010
     * Overworld - Route 1 (Captured Wooloo): 63324
     * Overworld - Slumbering Weald: 6067
     * Tree - Stepping-Stone Sea: 7509
