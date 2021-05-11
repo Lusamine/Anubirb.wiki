@@ -2,14 +2,16 @@ This page will be updated with the number of Pokémon in each section of this re
 
 * **Egg**: 30885
 * **Encounter Slots**:
-    * Fishing - Route 2 (Dex Recommendation Feebas): 39343
+    * Fishing - Route 2 (DexRec Feebas): 39343
     * Overworld - Glimwood Tangle (SH ENG): 12249
     * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247669
     * Overworld - Old Cemetery (SH): 25523
     * Overworld - Old Cemetery (SW): 1010
     * Overworld - Route 1 (Captured Wooloo): 63324
+    * Overworld - Route 5 (DexRec Nincada Drifloon Dottler Farfetchd): 7554
     * Overworld - Slumbering Weald: 6067
+    * Tree - Ballimere Lake (DexRec Munchlax): 11523
     * Tree - Stepping-Stone Sea: 7509
 * **Encounter Static**:
     * Gift: Given to you by an NPC. Has your OT.
