@@ -11,6 +11,9 @@ This page will be updated with the number of Pokémon in each section of this re
     * Overworld - Route 1 (Captured Wooloo): 63324
     * Overworld - Route 5 (DexRec Nincada Drifloon Dottler Farfetchd): 7554
     * Overworld - Slumbering Weald: 6067
+    * Overworld - South Lake Miloch (DexRec Nincada Machop, Sandstorm, Shield): 92384
+    * Overworld - South Lake Miloch (DexRec Nincada Roselia, Intense Sun, Shield): 15127
+    * Overworld - South Lake Miloch (Sandstorm, Sword): 1743
     * Tree - Ballimere Lake (DexRec Munchlax): 11523
     * Tree - Stepping-Stone Sea: 7509
 * **Encounter Static**:
