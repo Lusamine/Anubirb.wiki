@@ -1,7 +1,7 @@
 This page will be updated with the number of Pokémon in each section of this repository.
 
 * **Egg**: 30885
-* **Encounter Slots**:
+* **Encounter Slots**: Variety of levels and species.
     * Fishing - Route 2 (DexRec Feebas): 39343
     * Overworld - Glimwood Tangle (SH ENG): 12249
     * Overworld - Glimwood Tangle (SH KOR): 46522
@@ -16,7 +16,8 @@ This page will be updated with the number of Pokémon in each section of this re
     * Overworld - South Lake Miloch (Sandstorm, Sword): 1743
     * Tree - Ballimere Lake (DexRec Munchlax): 11523
     * Tree - Stepping-Stone Sea: 7509
-* **Encounter Static**:
+    * Tree - Stepping-Stone Sea (DexRec Applin Flapple): 12554
+* **Encounter Static**: Fixed level and species/form at the same location.
     * Gift: Given to you by an NPC. Has your OT.
         * Gmax Bulbasaur: 57
         * Gmax Charmander: 339
