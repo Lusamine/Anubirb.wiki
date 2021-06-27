@@ -4,6 +4,7 @@ This page will be updated with the number of Pokémon in each section of this re
 * **Encounter Slots**: Variety of levels and species.
     * Fishing - Route 2 (DexRec Feebas): 39343
     * Overworld - Glimwood Tangle (SH ENG): 12249
+    * Overworld - Glimwood Tangle (SH ENG, DexRec Sinistea): 3523
     * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247669
     * Overworld - Old Cemetery (SH): 25523
