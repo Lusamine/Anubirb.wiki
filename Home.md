@@ -7,7 +7,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * Overworld - Glimwood Tangle (SH ENG, DexRec Sinistea): 3523
     * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247669
-    * Overworld - Old Cemetery (SH): 25523
+    * Overworld - Old Cemetery (SH): 31720
     * Overworld - Old Cemetery (SW): 1010
     * Overworld - Route 1 (Captured Wooloo): 63324
     * Overworld - Route 5 (DexRec Nincada Drifloon Dottler Farfetchd): 7554
