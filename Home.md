@@ -109,10 +109,10 @@ This page will be updated with the number of Pokémon in each section of this re
     * SWSH Compatible: 522
 * **Raid**:
     * **Distribution**: Distribution events through Wild Area News. 4360
-    * **Shared**: Raid events hosted to other players. 269
+    * **Shared**: Raid events hosted to other players. 268
     * **Orion - Base**: Base game Wild Area. 12799
     * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
     * **Rigel1 - Isle of Armor**: 2811
     * **Rigel2 - Crown Tundra**: 1109
-    * **Rigel2 - Dynamax Adventure**: 55
+    * **Rigel2 - Dynamax Adventure**: 68
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
