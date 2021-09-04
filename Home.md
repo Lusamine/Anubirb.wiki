@@ -113,11 +113,11 @@ This page will be updated with the number of Pokémon in each section of this re
     * HOMEbound: 244
     * SWSH Compatible: 522
 * **Raid**:
-    * **Distribution**: Distribution events through Wild Area News. 4360
-    * **Shared**: Raid events hosted to other players. 268
-    * **Orion - Base**: Base game Wild Area. 12799
+    * **Distribution**: Distribution events through Wild Area News. 4479
+    * **Shared**: Raid events hosted to other players. 280
+    * **Orion - Base**: Base game Wild Area. 12991
     * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
-    * **Rigel1 - Isle of Armor**: 2811
-    * **Rigel2 - Crown Tundra**: 1109
-    * **Rigel2 - Dynamax Adventure**: 68
+    * **Rigel1 - Isle of Armor**: 2958
+    * **Rigel2 - Crown Tundra**: 1289
+    * **Rigel2 - Dynamax Adventure**: 85
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
