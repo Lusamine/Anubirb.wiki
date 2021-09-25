@@ -1,5 +1,6 @@
 This page will be updated with the number of Pokémon in each section of this repository.
 
+## SWSH
 * **Egg**: 30885
 * **Encounter Slots**: Variety of levels and species.
     * Fishing - Route 2 (DexRec Feebas): 39343
@@ -112,12 +113,22 @@ This page will be updated with the number of Pokémon in each section of this re
 * **Pokémon GO**: Transferred Pokémon dumped from SWSH or HOME.
     * HOMEbound: 558
     * SWSH Compatible: 1469
-* **Raid**:
-    * **Distribution**: Distribution events through Wild Area News. 4479
-    * **Shared**: Raid events hosted to other players. 280
-    * **Orion - Base**: Base game Wild Area. 12991
-    * **Orion - Distribution Crystal**: Event Dynamax Crystals at Watchtower Ruins. 2
-    * **Rigel1 - Isle of Armor**: 2958
-    * **Rigel2 - Crown Tundra**: 1289
-    * **Rigel2 - Dynamax Adventure**: 85
+* **Raid**
+    * Distribution: Distribution events through Wild Area News. 4495
+    * Shared: Raid events hosted to other players. 280
+    * Orion - Base: Base game Wild Area. 12997
+    * Orion - Distribution Crystal: Event Dynamax Crystals at Watchtower Ruins. 2
+    * Rigel1 - Isle of Armor: 2973
+    * Rigel2 - Crown Tundra: 1319
+    * Rigel2 - Dynamax Adventure: 85
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
+
+## LGPE
+* Encounter Slots:
+    * Mt. Moon - B2F (Chain Clefairy). 28549
+* **Encounter Static**: Fixed level and species/form at the same location.
+    * 143 - Snorlax: 328
+    * 144 - Articuno: 3425
+    * 145 - Zapdos: 103
+    * 146 - Moltres: 1058
+    * 150 - Mewtwo: 3468
