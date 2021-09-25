@@ -125,7 +125,7 @@ This page will be updated with the number of Pokémon in each section of this re
 
 ## LGPE
 * Encounter Slots:
-    * Mt. Moon - B2F (Chain Clefairy). 28549
+    * Mt. Moon - B2F (Chain Clefairy): 28549
 * **Encounter Static**: Fixed level and species/form at the same location.
     * 143 - Snorlax: 328
     * 144 - Articuno: 3425
