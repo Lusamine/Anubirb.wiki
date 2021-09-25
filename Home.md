@@ -110,9 +110,6 @@ This page will be updated with the number of Pokémon in each section of this re
 	* Partner Cap Pikachu: 640
 	* World Cap Pikachu: 647
     * VGC20 Porygon2: 1328
-* **Pokémon GO**: Transferred Pokémon dumped from SWSH or HOME.
-    * HOMEbound: 558
-    * SWSH Compatible: 1469
 * **Raid**
     * Distribution: Distribution events through Wild Area News. 4495
     * Shared: Raid events hosted to other players. 280
@@ -132,3 +129,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * 145 - Zapdos: 103
     * 146 - Moltres: 1058
     * 150 - Mewtwo: 3468
+
+## Pokémon GO
+* HOMEbound: 558
+* SWSH Compatible: 1469
