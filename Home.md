@@ -111,7 +111,7 @@ This page will be updated with the number of Pokémon in each section of this re
 	* World Cap Pikachu: 647
     * VGC20 Porygon2: 1328
 * **Raid**
-    * Distribution: Distribution events through Wild Area News. 4495
+    * Distribution: Distribution events through Wild Area News. 4528
     * Shared: Raid events hosted to other players. 280
     * Orion - Base: Base game Wild Area. 12997
     * Orion - Distribution Crystal: Event Dynamax Crystals at Watchtower Ruins. 2
