@@ -3,6 +3,22 @@ This page will be updated with the number of Pokémon in each section of this re
 ## SWSH
 * **Egg**: 30885
 * **Encounter Slots**: Variety of levels and species.
+    * Chain Fishing - Assorted Locations: `Natural` directory contains Pokémon collected from sequentially reeling in and KOing every Pokémon, while `Forced` directory contains Pokémon collected from forcing the fishing chain to a specific number within the interval.
+        * Chain 00-02
+            - Forced: 6359
+            - Natural: 4199
+        * Chain 03-06
+            - Forced: 3526
+            - Natural: 7014
+        * Chain 07-14
+            - Forced: 1078
+            - Natural: 8954
+        * Chain 15-24
+            - Forced: 5747
+            - Natural: 4398
+        * Chain 25+
+            - Forced: 9268
+            - Natural: 732
     * Fishing - Route 2 (DexRec Feebas): 39343
     * Fishing - Challenge Beach (DexRec Dhelmise, Harvest, Normal Weather): 8973
     * Fishing - Frigid Sea (DexRec Dhelmise, Harvest, Normal Weather): 5333
@@ -13,6 +29,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * Overworld - Glimwood Tangle (SH ENG, DexRec Sinistea): 3523
     * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247669
+    * Overworld - Old Cemetery (Authentic Sinistea KO Only): 33558
     * Overworld - Old Cemetery (SH): 31720
     * Overworld - Old Cemetery (SW): 1010
     * Overworld - Route 1 (Captured Wooloo): 63324
