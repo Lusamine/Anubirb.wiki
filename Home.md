@@ -1,8 +1,64 @@
 This page will be updated with the number of Pokémon in each section of this repository.
 
+### Definitions  
+- Egg: Nursery eggs, doesn't include gift eggs.
+- Encounter Static: Fixed level and species/form at the same location.
+- Encounter Slots: Random level and species/form, e.g. grass and surfing encounters.
+- Mystery Gift: Events obtained directly from official servers.
+
+## BDSP
+* **Egg**: 32
+* **Encounter Slots**
+    * Acuity Lakefront: 1
+    * Eterna Forest: 15
+    * Grand Underground: 319
+    * Great Marsh: 38
+    * Honey Tree: 4
+    * Iron Island: 2
+    * Lake Verity: 70
+    * Maniac Tunnel: 1
+    * Mount Coronet: 3
+    * Oreburgh Gate: 4
+    * Oreburgh Mine: 1
+    * Route 201: 1
+    * Route 202: 128
+    * Route 203: 2
+    * Route 204: 3
+    * Route 207: 2
+    * Route 208: 2
+    * Route 209: 4
+    * Route 211: 2
+    * Route 212: 2
+    * Route 213: 21
+    * Route 214: 2
+    * Route 217: 1
+    * Route 218: 253
+    * Route 222: 2
+    * Route 223: 2
+    * Route 225: 7
+    * Rune Maniac Cave: 1
+    * Solaceon Ruins: 79
+    * Trophy Garden: 8
+    * Valley Windworks: 39
+    * Valor Lakefront: 1
+    * Victory Road: 1
+* **Encounter Static**
+    * Assorted: 4
+    * Gift: 7
+    * In-Game Trade: 5
+    * Ramanas Park: 13
+* **Mystery Gift**: 3
+* **ZoneID Collection**: Cloned eggs hatched in as many met locations as possible. 681
+
+## LA
+* **Encounter Slots**: 4472
+    * Unown - Solaceon Ruins: 1470
+* **Static Encounters**: 49
+    * Static Unown: 37
+
 ## SWSH
 * **Egg**: 30885
-* **Encounter Slots**: Variety of levels and species.
+* **Encounter Slots**
     * Chain Fishing - Assorted Locations: `Natural` directory contains Pokémon collected from sequentially reeling in and KOing every Pokémon, while `Forced` directory contains Pokémon collected from forcing the fishing chain to a specific number within the interval.
         * Chain 00-02
             - Forced: 6359
@@ -41,7 +97,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * Tree - Ballimere Lake (DexRec Munchlax): 11523
     * Tree - Stepping-Stone Sea: 7509
     * Tree - Stepping-Stone Sea (DexRec Applin Flapple): 12554
-* **Encounter Static**: Fixed level and species/form at the same location.
+* **Encounter Static**
     * Gift: Given to you by an NPC. Has your OT.
         * Gmax Bulbasaur: 57
         * Gmax Charmander: 339
@@ -138,7 +194,7 @@ This page will be updated with the number of Pokémon in each section of this re
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
 
 ## LGPE
-* Encounter Slots:
+* **Encounter Slots**
     * Mt. Moon - B2F (Chain Clefairy): 28549
 * **Encounter Static**: Fixed level and species/form at the same location.
     * 143 - Snorlax: 328
