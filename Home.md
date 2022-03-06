@@ -81,7 +81,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * Fishing - Frigid Sea (DexRec Dhelmise, Harvest, Snowing Weather): 2205
     * Fishing - Frigid Sea (DexRec Dhelmise, Snowing Weather): 2873
     * Fishing - Frigid Sea (Harvest, Cloudy Weather): 3824
-    * Overworld - Glimwood Tangle (SH ENG): 12249
+    * Overworld - Glimwood Tangle (SH ENG): 107570
     * Overworld - Glimwood Tangle (SH ENG, DexRec Sinistea): 3523
     * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247669
