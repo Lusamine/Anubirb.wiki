@@ -51,7 +51,7 @@ This page will be updated with the number of Pokémon in each section of this re
 * **ZoneID Collection**: Cloned eggs hatched in as many met locations as possible. 681
 
 ## LA
-* **Encounter Slots**: 4472
+* **Encounter Slots**: 6530
     * Unown - Solaceon Ruins: 1470
 * **Static Encounters**: 49
     * Static Unown: 37
