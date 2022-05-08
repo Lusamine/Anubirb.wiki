@@ -52,8 +52,13 @@ This page will be updated with the number of Pokémon in each section of this re
 
 ## LA
 * **Encounter Slots**: 6530
-    * Unown - Solaceon Ruins: 1470
-* **Static Encounters**: 49
+    * Distortion: 218
+    * Landmark: 54
+    * Mass Outbreak: 874
+    * Massive Mass Outbreak: 2718
+    * Overworld
+        * Unown - Solaceon Ruins: 1470
+* **Static Encounters**: 69
     * Static Unown: 37
 
 ## SWSH
