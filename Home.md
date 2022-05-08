@@ -56,7 +56,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * Landmark: 54
     * Mass Outbreak: 874
     * Massive Mass Outbreak: 2718
-    * Overworld
+    * Overworld: 3300
         * Unown - Solaceon Ruins: 1470
 * **Static Encounters**: 69
     * Static Unown: 37
