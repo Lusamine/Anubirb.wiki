@@ -209,5 +209,5 @@ This page will be updated with the number of Pokémon in each section of this re
     * 150 - Mewtwo: 3468
 
 ## Pokémon GO
-* HOMEbound: 558
-* SWSH Compatible: 1469
+* HOMEbound: 1343
+* SWSH Compatible: 3857
