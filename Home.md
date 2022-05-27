@@ -215,3 +215,5 @@ This page will be updated with the number of Pokémon in each section of this re
 * HOME v2: new format, each EH1 has a corresponding PH1. Cannot be used in HOME, just for looking.
     * EH1: 2473
     * PH1: 2473
+    * PA8: 4
+    * PB8: 4
