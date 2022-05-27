@@ -212,8 +212,7 @@ This page will be updated with the number of Pokémon in each section of this re
 * HOME v1: old PK8 format prior to BDSP/LA connectivity.
     * HOMEbound: 1343
     * SWSH Compatible: 3857
-* HOME v2: new format, each EH1 has a corresponding PH1. Cannot be used in HOME, just for looking.
-    * EH1: 2473
-    * PH1: 2473
+* HOME v2:
+    * EH1/PH1: Each EH1 has a corresponding PH1. Cannot be used in HOME, just for looking. 2473
     * PA8: 4
     * PB8: 4
