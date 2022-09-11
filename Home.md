@@ -216,3 +216,4 @@ This page will be updated with the number of Pokémon in each section of this re
     * EH1: Cannot be used in HOME, just for looking. 2473
     * PA8: 4
     * PB8: 4
+    * PK8: 533
