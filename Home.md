@@ -6,6 +6,28 @@ This page will be updated with the number of Pokémon in each section of this re
 - Encounter Slots: Random level and species/form, e.g. grass and surfing encounters.
 - Mystery Gift: Events obtained directly from official servers.
 
+## SV
+* **Egg**: 64
+* **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 153
+* **Encounter Slots**: Randomly generated in the overworld. 952
+* **Encounter Static**: Scripted encounters. 42
+* **Mystery Gift**: Collected from official servers.
+    * Early Purchase Flying Pikachu: 2
+    * Jiseok Garganacl: 5531
+  
+* **Tera Raid**:
+
+## LA
+* **Encounter Slots**: 6530
+    * Distortion: 218
+    * Landmark: 54
+    * Mass Outbreak: 874
+    * Massive Mass Outbreak: 2718
+    * Overworld: 3300
+        * Unown - Solaceon Ruins: 1470
+* **Static Encounters**: 69
+    * Static Unown: 37
+
 ## BDSP
 * **Egg**: 32
 * **Encounter Slots**
@@ -49,17 +71,6 @@ This page will be updated with the number of Pokémon in each section of this re
     * Ramanas Park: 13
 * **Mystery Gift**: 3
 * **ZoneID Collection**: Cloned eggs hatched in as many met locations as possible. 681
-
-## LA
-* **Encounter Slots**: 6530
-    * Distortion: 218
-    * Landmark: 54
-    * Mass Outbreak: 874
-    * Massive Mass Outbreak: 2718
-    * Overworld: 3300
-        * Unown - Solaceon Ruins: 1470
-* **Static Encounters**: 69
-    * Static Unown: 37
 
 ## SWSH
 * **Egg**: 30885
@@ -189,12 +200,12 @@ This page will be updated with the number of Pokémon in each section of this re
 	* World Cap Pikachu: 647
     * VGC20 Porygon2: 1328
 * **Raid**
-    * Distribution: Distribution events through Wild Area News. 4528
-    * Shared: Raid events hosted to other players. 280
-    * Orion - Base: Base game Wild Area. 12997
+    * Distribution: Distribution events through Wild Area News. 4938
+    * Shared: Raid events hosted to other players. 281
+    * Orion - Base: Base game Wild Area. 12882
     * Orion - Distribution Crystal: Event Dynamax Crystals at Watchtower Ruins. 2
-    * Rigel1 - Isle of Armor: 2973
-    * Rigel2 - Crown Tundra: 1319
+    * Rigel1 - Isle of Armor: 2983
+    * Rigel2 - Crown Tundra: 1320
     * Rigel2 - Dynamax Adventure: 85
 * **Restricted Sparring**: Dumped opponent Pokémon from the IoA Restricted Sparring challenge. 801
 
