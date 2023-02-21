@@ -9,7 +9,7 @@ This page will be updated with the number of Pokémon in each section of this re
 ## SV
 * **Egg**: 64
 * **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 153
-* **Encounter Slots**: Randomly generated in the overworld. 952
+* **Encounter Slots**: 952
 * **Encounter Static**: Scripted encounters. 42
 * **Mystery Gift**: Collected from official servers.
     * Early Purchase Flying Pikachu: 2
