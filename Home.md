@@ -17,7 +17,7 @@ This page will be updated with the number of Pokémon in each section of this re
 * **Tera Raid**:
     * Base: Stock 1-6 star raids from the base game. 247
     * Distribution: Event 1-5 star raids. 14
-    * Mighty: Event 7 star raids. 1
+    * Mighty: Event 7 star raids. 2
 
 ## LA
 * **Encounter Slots**: 6530
