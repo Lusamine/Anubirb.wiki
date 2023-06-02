@@ -16,8 +16,8 @@ This page will be updated with the number of Pokémon in each section of this re
     * Jiseok Garganacl: 5531
 * **Tera Raid**:
     * Base: Stock 1-6 star raids from the base game. 247
-    * Distribution: Event 1-5 star raids. 20
-    * Mighty: Event 7 star raids. 4
+    * Distribution: Event 1-5 star raids. 26
+    * Mighty: Event 7 star raids. 7
 
 ## LA
 * **Encounter Slots**: 6530
@@ -225,8 +225,15 @@ This page will be updated with the number of Pokémon in each section of this re
 * HOME v1: old PK8 format prior to BDSP/LA connectivity.
     * HOMEbound: 1343
     * SWSH Compatible: 3857
-* HOME v2:
-    * EH1: Cannot be used in HOME, just for looking. 2473
+* HOME v2
     * PA8: 4
     * PB8: 4
     * PK8: 533
+
+## HOME
+* HOME v2: Update for BDSP/LA compatibility
+    * Pokémon GO
+        * EH1: Cannot be used in HOME, just for looking. 2338
+        * PH1: Cannot be used in HOME, just for looking. 2338
+* HOME v3: Update for SV compatibility
+    * Transfer Test: An LGPE-origin Pikachu was moved to SWSH, BDSP, LA, and SV. Game-specific interactions occurred in each game. 14
