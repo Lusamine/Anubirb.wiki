@@ -16,18 +16,18 @@ This page will be updated with the number of Pokémon in each section of this re
     * Jiseok Garganacl: 5531
 * **Tera Raid**:
     * Base: Stock 1-6 star raids from the base game. 247
-    * Distribution: Event 1-5 star raids. 26
-    * Mighty: Event 7 star raids. 7
+    * Distribution: Event 1-5 star raids. 31
+    * Mighty: Event 7 star raids. 8
 
 ## LA
 * **Encounter Slots**: 6530
     * Distortion: 218
     * Landmark: 54
-    * Mass Outbreak: 874
-    * Massive Mass Outbreak: 2718
+    * Mass Outbreak: 872
+    * Massive Mass Outbreak: 2719
     * Overworld: 3300
         * Unown - Solaceon Ruins: 1470
-* **Static Encounters**: 69
+* **Static Encounters**: 68
     * Static Unown: 37
 
 ## BDSP
@@ -72,10 +72,9 @@ This page will be updated with the number of Pokémon in each section of this re
     * In-Game Trade: 5
     * Ramanas Park: 13
 * **Mystery Gift**: 3
-* **ZoneID Collection**: Cloned eggs hatched in as many met locations as possible. 681
 
 ## SWSH
-* **Egg**: 30885
+* **Egg**: 78
 * **Encounter Slots**
     * Chain Fishing - Assorted Locations: `Natural` directory contains Pokémon collected from sequentially reeling in and KOing every Pokémon, while `Forced` directory contains Pokémon collected from forcing the fishing chain to a specific number within the interval.
         * Chain 00-02
@@ -94,27 +93,9 @@ This page will be updated with the number of Pokémon in each section of this re
             - Forced: 9268
             - Natural: 732
     * Fishing - Route 2 (DexRec Feebas): 39343
-    * Fishing - Challenge Beach (DexRec Dhelmise, Harvest, Normal Weather): 8973
-    * Fishing - Frigid Sea (DexRec Dhelmise, Harvest, Normal Weather): 5333
-    * Fishing - Frigid Sea (DexRec Dhelmise, Harvest, Snowing Weather): 2205
-    * Fishing - Frigid Sea (DexRec Dhelmise, Snowing Weather): 2873
-    * Fishing - Frigid Sea (Harvest, Cloudy Weather): 3824
-    * Overworld - Glimwood Tangle (SH ENG): 107570
-    * Overworld - Glimwood Tangle (SH ENG, DexRec Sinistea): 3523
-    * Overworld - Glimwood Tangle (SH KOR): 46522
     * Overworld - Glimwood Tangle (SW): 247669
-    * Overworld - Old Cemetery (Authentic Sinistea KO Only): 33558
-    * Overworld - Old Cemetery (SH): 31720
-    * Overworld - Old Cemetery (SW): 1010
     * Overworld - Route 1 (Captured Wooloo): 63324
-    * Overworld - Route 5 (DexRec Nincada Drifloon Dottler Farfetchd): 7554
-    * Overworld - Slumbering Weald: 6067
-    * Overworld - South Lake Miloch (DexRec Nincada Machop, Sandstorm, Shield): 92384
-    * Overworld - South Lake Miloch (DexRec Nincada Roselia, Intense Sun, Shield): 15127
-    * Overworld - South Lake Miloch (Sandstorm, Sword): 1743
-    * Tree - Ballimere Lake (DexRec Munchlax): 11523
     * Tree - Stepping-Stone Sea: 7509
-    * Tree - Stepping-Stone Sea (DexRec Applin Flapple): 12554
 * **Encounter Static**
     * Gift: Given to you by an NPC. Has your OT.
         * Gmax Bulbasaur: 57
@@ -223,17 +204,27 @@ This page will be updated with the number of Pokémon in each section of this re
 
 ## Pokémon GO
 * HOME v1: old PK8 format prior to BDSP/LA connectivity.
-    * HOMEbound: 1343
-    * SWSH Compatible: 3857
+    * HOMEbound: 1458
+    * SWSH Compatible: 4035
 * HOME v2
     * PA8: 4
     * PB8: 4
     * PK8: 533
+* HOME v3
+    * PA8: 84
+    * PB8: 190
+        * Premier Ball Glitch: 1
+    * PK8: 817
+        * Premier Ball Glitch: 17
+    * PK9: 139
 
 ## HOME
 * HOME v2: Update for BDSP/LA compatibility
     * Pokémon GO
-        * EH1: Cannot be used in HOME, just for looking. 2338
+        * EH1: Cannot be used in HOME, just for looking. 2355
         * PH1: Cannot be used in HOME, just for looking. 2338
 * HOME v3: Update for SV compatibility
+    * Pokémon GO
+        * EH2: Cannot be used in HOME, just for looking. 669
+        * PH2: Cannot be used in HOME, just for looking. 669
     * Transfer Test: An LGPE-origin Pikachu was moved to SWSH, BDSP, LA, and SV. Game-specific interactions occurred in each game. 14
