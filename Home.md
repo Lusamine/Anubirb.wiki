@@ -12,12 +12,29 @@ This page will be updated with the number of Pokémon in each section of this re
 * **Encounter Slots**: 952
 * **Encounter Static**: Scripted encounters. 42
 * **Mystery Gift**: Collected from official servers.
-    * Early Purchase Flying Pikachu: 2
-    * Jiseok Garganacl: 5531
+    * 0006 - Dark Tera Charizard: 2
+    * 0025 - Early Purchase Flying Pikachu: 2
+    * 0059 - Paul's Arcanine: 1
+    * 0151 - Random Tera Mew: 1
+    * 0423 - Eduardo's Gastrodon: 1
+    * 0423 - Wonseok's Gastrodon: 1
+    * 0437 - Shimizu's Bronzong: 1
+    * 0448 - Shiny Buddy Lucario: 1
+    * 0491 - New Moon Darkrai: 1
+    * 0861 - Nontaro's Grimmsnarl: 1
+    * 0887 - Alex's Dragapult: 1
+    * 0906 - Liko's Sprigatito: 1
+    * 0923 - YOASOBI Pawmot: 1
+    * 0934 - Jiseok's Garganacl: 5531
+    * 0964 - Gavin's Palafin: 1
+    * 0966 - Team Star Revavroom: 1
+    * 0975 - Glaseado Cetitan: 2
+    * 0992 - Marco's Iron Hands: 1
+    * 0999 - Paldea Gimmighoul: 1
 * **Tera Raid**:
-    * Base: Stock 1-6 star raids from the base game. 247
-    * Distribution: Event 1-5 star raids. 31
-    * Mighty: Event 7 star raids. 8
+    * Base: Stock 1-6 star raids from the base game. 258
+    * Distribution: Event 1-5 star raids. 55
+    * Mighty: Event 7 star raids. 20
 
 ## LA
 * **Encounter Slots**: 6530
@@ -163,7 +180,6 @@ This page will be updated with the number of Pokémon in each section of this re
         * Impidimp (Glimwood Tangle): 15597
         * Morgrem (Glimwood Tangle): 34
         * Zacian: 15412
-        * Zacian (Shiny Enabled): 20174
         * Eternatus: 1536
         * Regieleki: 5208
         * Regidrago: 149
