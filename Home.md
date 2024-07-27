@@ -8,9 +8,10 @@ This page will be updated with the number of Pokémon in each section of this re
 
 ## SV
 * **Egg**: 64
-* **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 153
-* **Encounter Slots**: 952
-* **Encounter Static**: Scripted encounters. 42
+* **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 198
+* **Encounter Outbreak**: 32
+* **Encounter Slots**: 1117
+* **Encounter Static**: Scripted encounters. 57
 * **Mystery Gift**: Collected from official servers.
     * 0006 - Dark Tera Charizard: 2
     * 0025 - Early Purchase Flying Pikachu: 2
@@ -24,6 +25,8 @@ This page will be updated with the number of Pokémon in each section of this re
     * 0861 - Nontaro's Grimmsnarl: 1
     * 0887 - Alex's Dragapult: 1
     * 0906 - Liko's Sprigatito: 1
+    * 0909 - Roy's Fuecoco: 1
+    * 0912 - Dot's Quaxly: 1
     * 0923 - YOASOBI Pawmot: 1
     * 0934 - Jiseok's Garganacl: 5531
     * 0964 - Gavin's Palafin: 1
@@ -32,9 +35,9 @@ This page will be updated with the number of Pokémon in each section of this re
     * 0992 - Marco's Iron Hands: 1
     * 0999 - Paldea Gimmighoul: 1
 * **Tera Raid**:
-    * Base: Stock 1-6 star raids from the base game. 258
-    * Distribution: Event 1-5 star raids. 55
-    * Mighty: Event 7 star raids. 20
+    * Base: Stock 1-6 star raids from the base game. 254
+    * Distribution: Event 1-5 star raids. 57
+    * Mighty: Event 7 star raids. 25
 
 ## LA
 * **Encounter Slots**: 6530
@@ -49,40 +52,7 @@ This page will be updated with the number of Pokémon in each section of this re
 
 ## BDSP
 * **Egg**: 32
-* **Encounter Slots**
-    * Acuity Lakefront: 1
-    * Eterna Forest: 15
-    * Grand Underground: 319
-    * Great Marsh: 38
-    * Honey Tree: 4
-    * Iron Island: 2
-    * Lake Verity: 70
-    * Maniac Tunnel: 1
-    * Mount Coronet: 3
-    * Oreburgh Gate: 4
-    * Oreburgh Mine: 1
-    * Route 201: 1
-    * Route 202: 128
-    * Route 203: 2
-    * Route 204: 3
-    * Route 207: 2
-    * Route 208: 2
-    * Route 209: 4
-    * Route 211: 2
-    * Route 212: 2
-    * Route 213: 21
-    * Route 214: 2
-    * Route 217: 1
-    * Route 218: 253
-    * Route 222: 2
-    * Route 223: 2
-    * Route 225: 7
-    * Rune Maniac Cave: 1
-    * Solaceon Ruins: 79
-    * Trophy Garden: 8
-    * Valley Windworks: 39
-    * Valor Lakefront: 1
-    * Victory Road: 1
+* **Encounter Slots**: 1022
 * **Encounter Static**
     * Assorted: 4
     * Gift: 7
@@ -224,15 +194,17 @@ This page will be updated with the number of Pokémon in each section of this re
     * SWSH Compatible: 4035
 * HOME v2
     * PA8: 4
-    * PB8: 4
-    * PK8: 533
+    * PB8: 118
+    * PK8: 538
 * HOME v3
-    * PA8: 84
-    * PB8: 190
+    * PA8: 87
         * Premier Ball Glitch: 1
-    * PK8: 817
-        * Premier Ball Glitch: 17
-    * PK9: 139
+    * PB8: 469
+        * Premier Ball Glitch: 7
+    * PK8: 1145
+        * Premier Ball Glitch: 34
+    * PK9: 920
+        * Premier Ball Glitch: 40
 
 ## HOME
 * HOME v2: Update for BDSP/LA compatibility
@@ -241,6 +213,6 @@ This page will be updated with the number of Pokémon in each section of this re
         * PH1: Cannot be used in HOME, just for looking. 2338
 * HOME v3: Update for SV compatibility
     * Pokémon GO
-        * EH2: Cannot be used in HOME, just for looking. 669
-        * PH2: Cannot be used in HOME, just for looking. 669
+        * EH2: Cannot be used in HOME, just for looking. 1560
+        * PH2: Cannot be used in HOME, just for looking. 1560
     * Transfer Test: An LGPE-origin Pikachu was moved to SWSH, BDSP, LA, and SV. Game-specific interactions occurred in each game. 14
