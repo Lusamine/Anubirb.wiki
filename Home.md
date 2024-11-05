@@ -8,10 +8,11 @@ This page will be updated with the number of Pokémon in each section of this re
 
 ## SV
 * **Egg**: 64
-* **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 198
-* **Encounter Outbreak**: 32
-* **Encounter Slots**: 1117
+* **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 200
+* **Encounter Outbreak**: 51
+* **Encounter Slots**: 1145
 * **Encounter Static**: Scripted encounters. 57
+* **Gift or Trade**: Static gifts or NPC trades. 29
 * **Mystery Gift**: Collected from official servers.
     * 0006 - Dark Tera Charizard: 2
     * 0025 - Early Purchase Flying Pikachu: 2
@@ -35,9 +36,9 @@ This page will be updated with the number of Pokémon in each section of this re
     * 0992 - Marco's Iron Hands: 1
     * 0999 - Paldea Gimmighoul: 1
 * **Tera Raid**:
-    * Base: Stock 1-6 star raids from the base game. 254
-    * Distribution: Event 1-5 star raids. 57
-    * Mighty: Event 7 star raids. 25
+    * Base: Stock 1-6 star raids from the base game. 257
+    * Distribution: Event 1-5 star raids. 58
+    * Mighty: Event 7 star raids. 30
 
 ## LA
 * **Encounter Slots**: 6530
