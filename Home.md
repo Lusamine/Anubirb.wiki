@@ -8,9 +8,9 @@ This page will be updated with the number of Pokémon in each section of this re
 
 ## SV
 * **Egg**: 64
-* **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 200
-* **Encounter Outbreak**: 51
-* **Encounter Slots**: 1145
+* **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 201
+* **Encounter Outbreak**: 72
+* **Encounter Slots**: 1179
 * **Encounter Static**: Scripted encounters. 57
 * **Gift or Trade**: Static gifts or NPC trades. 29
 * **Mystery Gift**: Collected from official servers.
@@ -32,13 +32,14 @@ This page will be updated with the number of Pokémon in each section of this re
     * 0934 - Jiseok's Garganacl: 5531
     * 0964 - Gavin's Palafin: 1
     * 0966 - Team Star Revavroom: 1
-    * 0975 - Glaseado Cetitan: 2
+    * 0975 - Glaseado Cetitan: 1291
+    * 0987 - Shin Yeo-Myeong's Flutter Mane: 1
     * 0992 - Marco's Iron Hands: 1
     * 0999 - Paldea Gimmighoul: 1
 * **Tera Raid**:
     * Base: Stock 1-6 star raids from the base game. 257
-    * Distribution: Event 1-5 star raids. 58
-    * Mighty: Event 7 star raids. 30
+    * Distribution: Event 1-5 star raids. 63
+    * Mighty: Event 7 star raids. 31
 
 ## LA
 * **Encounter Slots**: 6530
