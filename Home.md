@@ -6,6 +6,14 @@ This page will be updated with the number of Pokémon in each section of this re
 - Encounter Slots: Random level and species/form, e.g. grass and surfing encounters.
 - Mystery Gift: Events obtained directly from official servers.
 
+
+## LZA  
+* **Encounter Slots**: 809
+* **Encounter Static**: Scripted encounters. 18
+* **Gift or Trade**: Scripted gifts or trades. 18
+  **Random Fossil**: From reviving (not including original mission). 1976
+* **Mystery Gift**: 1
+
 ## SV
 * **Egg**: 64
 * **Encounter Fixed**: Fixed symbol encounters. Includes the overworld Tera Pokémon. 201
