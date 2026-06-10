@@ -215,6 +215,12 @@ This page will be updated with the number of Pokémon in each section of this re
         * Premier Ball Glitch: 34
     * PK9: 920
         * Premier Ball Glitch: 40
+* HOME v4
+    * PA9: 128
+    * PB8: 310
+    * PK8: 851
+    * PK9: 2507
+        * Premier Ball Glitch: 4
 
 ## HOME
 * HOME v2: Update for BDSP/LA compatibility
@@ -225,4 +231,8 @@ This page will be updated with the number of Pokémon in each section of this re
     * Pokémon GO
         * EH2: Cannot be used in HOME, just for looking. 1560
         * PH2: Cannot be used in HOME, just for looking. 1560
-    * Transfer Test: An LGPE-origin Pikachu was moved to SWSH, BDSP, LA, and SV. Game-specific interactions occurred in each game. 14
+* HOME v4: Update for LZA and Champions compatibility
+    * Pokémon GO
+        * EH2: Cannot be used in HOME, just for looking. 38
+        * PH2: Cannot be used in HOME, just for looking. 38
+* Transfer Test: An LGPE-origin Pikachu was moved to SWSH, BDSP, LA, SV, LZA, and Champions. Game-specific interactions occurred in each game. 21
