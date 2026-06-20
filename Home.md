@@ -216,6 +216,7 @@ This page will be updated with the number of Pokémon in each section of this re
     * PK9: 920
         * Premier Ball Glitch: 40
 * HOME v4
+    * PA8: 20
     * PA9: 128
     * PB8: 310
     * PK8: 851
